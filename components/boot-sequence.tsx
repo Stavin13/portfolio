@@ -31,13 +31,12 @@ export default function BootSequence() {
         <div className="mb-6 text-center">
           <pre className="text-xs sm:text-sm md:text-base whitespace-pre overflow-x-auto">
             {`
-  ██████╗ ██╗   ██╗██████╗ ███████╗██████╗ ███████╗███████╗ ██████╗
- ██╔════╝ ╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗██╔════╝██╔════╝██╔════╝
- ██║  ███╗ ╚████╔╝ ██████╔╝█████╗  ██████╔╝███████╗█████╗  ██║     
- ██║   ██║  ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗╚════██║██╔══╝  ██║     
- ╚██████╔╝   ██║   ██████╔╝███████╗██║  ██║███████║███████╗╚██████╗
-  ╚═════╝    ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝
-                                                                    
+  ██████╗   ██╗   ██╗  ██████╗    ███████╗   ██████╗
+ ██╔════╝   ╚██╗ ██╔╝  ██╔══██╗   ██╔════╝   ██╔══██╗
+ ██║  ███╗   ╚████╔╝   ██████╔╝   ██████╗    ██████╔╝
+ ██║   ██║    ╚██╔╝    ██╔══██╗   ██╔══╝     ██╔══██╗
+ ╚██████╔╝     ██║     ██████╔╝   ███████╗   ██║  ██║
+  ╚═════╝      ╚═╝     ╚═════╝    ╚══════╝   ╚═╝  ╚═╝
 `}
           </pre>
         </div>
@@ -57,7 +56,7 @@ export default function BootSequence() {
             <div className="flex mt-4">
               <span className="text-primary mr-2">&gt;</span>
               <span className="typing-animation text-foreground/90">
-                Boot sequence complete. Welcome to Gokul's secure terminal.
+                Boot sequence complete. Welcome to Stavin's secure terminal.
               </span>
               <span className="cursor-blink">_</span>
             </div>
