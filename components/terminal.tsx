@@ -2,7 +2,8 @@
 
 import type React from "react"
 import { useState, useEffect, useRef, useCallback } from "react"
-import { TerminalIcon, User, Briefcase, Code, Mail, GraduationCap, Award, Shield } from "lucide-react"
+import { User, Briefcase, Code, Mail, GraduationCap, Award, Shield } from "lucide-react"
+import { TerminalMark } from "@/components/terminal-mark"
 import { Button } from "@/components/ui/button"
 import { AboutSection } from "@/components/sections/about-section"
 import { EducationSection } from "@/components/sections/education-section"
@@ -232,7 +233,7 @@ export default function Terminal() {
   return (
     <div className="flex flex-col h-full">
       <div className="bg-black border border-white/30 rounded-t-md p-2 flex items-center">
-        <TerminalIcon className="h-4 w-4 text-white mr-2" />
+        <TerminalMark className="h-5 w-5 mr-2" />
         <span className="text-sm font-mono text-white">
           stavin@cybersec ~ {currentSection ? `/${currentSection}` : ""}
         </span>
