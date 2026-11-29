@@ -14,6 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://stavinfernandesportfolio.vercel.app"),
   title: "Stavin Fernandes| Cybersecurity Professional",
   description: "Cybersecurity portfolio of Stavin Fernandes- SOC Analyst, Security Engineer, and Threat Expert",
   generator: "v0.dev",
