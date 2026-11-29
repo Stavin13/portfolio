@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 import { AboutSection } from "@/components/sections/about-section"
 import { EducationSection } from "@/components/sections/education-section"
 import { SkillsSection } from "@/components/sections/skills-section"
-//import { ExperienceSection } from "@/components/sections/experience-section"
+import { ExperienceSection } from "@/components/sections/experience-section"
 import { ProjectsSection } from "@/components/sections/projects-section"
 import { CertificationsSection } from "@/components/sections/certifications-section"
 import { ContactSection } from "@/components/sections/contact-section"
@@ -137,7 +137,7 @@ export default function Terminal() {
         break
 
       case "experience":
-        output = <p className="text-white">Experience section is currently unavailable.</p>
+        output = <ExperienceSection />
         setCurrentSection("experience")
         break
 
