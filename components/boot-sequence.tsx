@@ -29,13 +29,17 @@ export default function BootSequence() {
     <div className="flex flex-col items-center justify-center h-full">
       <div className="w-full max-w-2xl bg-black/70 p-8 rounded-md border border-primary/30 font-mono text-primary">
         <div className="mb-6 text-center">
-          <pre className="text-xs sm:text-sm md:text-base whitespace-pre overflow-x-auto">
+          <pre
+            className="text-xs sm:text-sm md:text-base whitespace-pre overflow-x-auto leading-[1.15]"
+            style={{ fontFamily: 'ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace' }}
+          >
             {`
-  ____   __   __   ____     _____    ____
- / ___|  \\ \\ / /  | __ )   | ____|  |  _ \\
-| |       \\ V /   |  _ \\   |  _|    | |_) |
-| |___     | |    | |_) |  | |___   |  _ <
- \\____|    |_|    |____/   |_____|  |_| \\_\\
+  ██████╗   ██╗   ██╗  ██████╗    ███████╗   ██████╗
+ ██╔════╝   ╚██╗ ██╔╝  ██╔══██╗   ██╔════╝   ██╔══██╗
+ ██║  ███╗   ╚████╔╝   ██████╔╝   ██████╗    ██████╔╝
+ ██║   ██║    ╚██╔╝    ██╔══██╗   ██╔══╝     ██╔══██╗
+ ╚██████╔╝     ██║     ██████╔╝   ███████╗   ██║  ██║
+  ╚═════╝      ╚═╝     ╚═════╝    ╚══════╝   ╚═╝  ╚═╝
 `}
           </pre>
         </div>
