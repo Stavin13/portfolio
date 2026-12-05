@@ -2,7 +2,7 @@
 
 import type React from "react"
 import { useState, useEffect, useRef, useCallback } from "react"
-import { User, Briefcase, Code, Mail, GraduationCap, Award, Shield } from "lucide-react"
+import { User, Briefcase, Code, Mail, GraduationCap, Award, Shield, Bug } from "lucide-react"
 import { TerminalMark } from "@/components/terminal-mark"
 import { Button } from "@/components/ui/button"
 import { AboutSection } from "@/components/sections/about-section"
@@ -12,6 +12,7 @@ import { ExperienceSection } from "@/components/sections/experience-section"
 import { ProjectsSection } from "@/components/sections/projects-section"
 import { CertificationsSection } from "@/components/sections/certifications-section"
 import { ContactSection } from "@/components/sections/contact-section"
+import { DisclosuresSection } from "@/components/sections/disclosures-section"
 import { ImageAsciiLogo } from "@/components/image-ascii-logo"
 
 type Command = {
@@ -86,6 +87,9 @@ export default function Terminal() {
             <p className="font-bold">Available commands:</p>
             <ul className="space-y-1">
               <li>
+                <span className="text-white font-bold">whoami</span> - Who is Stavin
+              </li>
+              <li>
                 <span className="text-white font-bold">about</span> - Learn about Stavin
               </li>
               <li>
@@ -96,6 +100,9 @@ export default function Terminal() {
               </li>
               <li>
                 <span className="text-white font-bold">experience</span> - View work experience
+              </li>
+              <li>
+                <span className="text-white font-bold">disclosures</span> - View security research &amp; coordinated disclosure
               </li>
               <li>
                 <span className="text-white font-bold">projects</span> - View projects
@@ -119,6 +126,12 @@ export default function Terminal() {
           </div>
         )
         setCurrentSection(null)
+        break
+
+      case "disclosures":
+      case "security research":
+        output = <DisclosuresSection />
+        setCurrentSection("disclosures")
         break
 
       case "about":
@@ -161,6 +174,15 @@ export default function Terminal() {
         setCurrentSection(null)
         setInput("")
         return
+
+      case "whoami":
+        output = (
+          <p className="text-white">
+            <span className="text-primary">Independent Security Researcher</span> — Mumbai, India
+          </p>
+        )
+        setCurrentSection(null)
+        break
 
       case "scan":
         output = (
@@ -316,6 +338,18 @@ export default function Terminal() {
         >
           <Briefcase className="h-3 w-3 mr-1" />
           Experience
+        </Button>
+        <Button
+          variant="outline"
+          size="sm"
+          onClick={() => {
+            setInput("disclosures")
+            handleSubmit({ preventDefault: () => {} } as React.FormEvent)
+          }}
+          className="text-xs bg-black/50 hover:bg-black/70 text-white border-white/30"
+        >
+          <Bug className="h-3 w-3 mr-1" />
+          Research
         </Button>
         <Button
           variant="outline"

@@ -15,17 +15,17 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://stavinfernandesportfolio.vercel.app"),
-  title: "Stavin Fernandes| Cybersecurity Professional",
-  description: "Cybersecurity portfolio of Stavin Fernandes- SOC Analyst, Security Engineer, and Threat Expert",
+  title: "Stavin Fernandes — Independent Security Researcher",
+  description: "Open-source vulnerability auditing and coordinated disclosure. Published advisory with reporter credit; co-authored fix shipped in v0.13.5. 7 projects audited, 8 verified vulnerabilities.",
   generator: "v0.dev",
-  keywords: ["Cybersecurity", "SOC Analyst", "Security Engineer", "Threat Expert", "Portfolio"],
+  keywords: ["Independent Security Researcher", "Vulnerability Research", "Coordinated Disclosure", "Open-Source Security", "Terminal Security", "Malware Analysis", "Stavin Fernandes"],
   authors: [{ name: "Stavin Fernandes" }],
   creator: "Stavin Fernandes",
   robots: "index, follow",
   openGraph: {
     type: "website",
-    title: "Stavin Fernandes| Cybersecurity Professional",
-    description: "Cybersecurity portfolio of Stavin Fernandes- SOC Analyst, Security Engineer, and Threat Expert"
+    title: "Stavin Fernandes — Independent Security Researcher",
+    description: "Open-source vulnerability auditing and coordinated disclosure. Published advisory with reporter credit; co-authored fix shipped in v0.13.5. 7 projects audited, 8 verified vulnerabilities."
   }
 }
 
