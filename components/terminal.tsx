@@ -2,7 +2,7 @@
 
 import type React from "react"
 import { useState, useEffect, useRef, useCallback } from "react"
-import { User, Briefcase, Code, Mail, GraduationCap, Award, Shield, Bug } from "lucide-react"
+import { User, Briefcase, Code, Mail, GraduationCap, Award, Shield, Bug, BookOpen } from "lucide-react"
 import { TerminalMark } from "@/components/terminal-mark"
 import { Button } from "@/components/ui/button"
 import { AboutSection } from "@/components/sections/about-section"
@@ -13,6 +13,7 @@ import { ProjectsSection } from "@/components/sections/projects-section"
 import { CertificationsSection } from "@/components/sections/certifications-section"
 import { ContactSection } from "@/components/sections/contact-section"
 import { DisclosuresSection } from "@/components/sections/disclosures-section"
+import { BlogSection } from "@/components/sections/blog-section"
 import { ImageAsciiLogo } from "@/components/image-ascii-logo"
 
 type Command = {
@@ -102,10 +103,13 @@ export default function Terminal() {
                 <span className="text-white font-bold">experience</span> - View work experience
               </li>
               <li>
+                <span className="text-white font-bold">projects</span> - View projects
+              </li>
+              <li>
                 <span className="text-white font-bold">disclosures</span> - View security research &amp; coordinated disclosure
               </li>
               <li>
-                <span className="text-white font-bold">projects</span> - View projects
+                <span className="text-white font-bold">blog</span> - Read articles on Medium
               </li>
               <li>
                 <span className="text-white font-bold">certifications</span> - View certifications and competitions
@@ -152,6 +156,11 @@ export default function Terminal() {
       case "experience":
         output = <ExperienceSection />
         setCurrentSection("experience")
+        break
+
+      case "blog":
+        output = <BlogSection />
+        setCurrentSection("blog")
         break
 
       case "projects":
@@ -343,6 +352,18 @@ export default function Terminal() {
           variant="outline"
           size="sm"
           onClick={() => {
+            setInput("projects")
+            handleSubmit({ preventDefault: () => {} } as React.FormEvent)
+          }}
+          className="text-xs bg-black/50 hover:bg-black/70 text-white border-white/30"
+        >
+          <Code className="h-3 w-3 mr-1" />
+          Projects
+        </Button>
+        <Button
+          variant="outline"
+          size="sm"
+          onClick={() => {
             setInput("disclosures")
             handleSubmit({ preventDefault: () => {} } as React.FormEvent)
           }}
@@ -355,13 +376,13 @@ export default function Terminal() {
           variant="outline"
           size="sm"
           onClick={() => {
-            setInput("projects")
+            setInput("blog")
             handleSubmit({ preventDefault: () => {} } as React.FormEvent)
           }}
           className="text-xs bg-black/50 hover:bg-black/70 text-white border-white/30"
         >
-          <Code className="h-3 w-3 mr-1" />
-          Projects
+          <BookOpen className="h-3 w-3 mr-1" />
+          Blog
         </Button>
         <Button
           variant="outline"

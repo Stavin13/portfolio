@@ -18,7 +18,7 @@ $ cat focus.txt
 > private reporting. Proof-or-drop: no report without a working PoC.
 
 $ ls
-about  disclosures  education  skills  experience  projects  certifications  contact
+about  disclosures  blog  education  skills  experience  projects  certifications  contact
 `}
       </pre>
     </div>
